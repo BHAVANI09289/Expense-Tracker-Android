@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClearSpend — Expense Tracker Screen Design Prototype (Simulated)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="studio-header">
+    <div class="studio-brand">
+      <div class="brand-mark" id="studio-brand-mark" aria-hidden="true"></div>
+      <div>
+        <h1>ClearSpend</h1>
+        <div class="subtitle">
+          <span>Expense Tracker Screen Design</span>
+          <span class="sim-pill">Simulated Data</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="studio-nav" aria-label="Studio workspace views">
+      <button type="button" data-studio-view="prototype" class="active" aria-pressed="true">
+        <span data-icon="phone"></span>
+        <span>Prototype</span>
+      </button>
+      <button type="button" data-studio-view="board" aria-pressed="false">
+        <span data-icon="grid"></span>
+        <span>All Screens</span>
+      </button>
+      <button type="button" data-studio-view="system" aria-pressed="false">
+        <span data-icon="palette"></span>
+        <span>Design System</span>
+      </button>
+      <button type="button" data-studio-view="decisions" aria-pressed="false">
+        <span data-icon="book"></span>
+        <span>Decisions</span>
+      </button>
+    </nav>
+
+    <div class="studio-actions">
+      <button type="button" class="icon-btn" id="theme-toggle-btn" title="Toggle light or dark theme" aria-label="Toggle light or dark theme"></button>
+    </div>
+  </header>
+
+  <main class="studio-main">
+    <!-- VIEW 1: Interactive Clickable Prototype -->
+    <section id="view-prototype" class="view-panel active" aria-label="Interactive mobile prototype">
+      <div class="proto-layout">
+        <aside class="side-card" aria-label="Screen navigation">
+          <h2>Screens (S1–S7)</h2>
+          <div class="screen-jump-list" id="screen-jump-list"></div>
+
+          <h2 style="margin-top: 20px;">Test States</h2>
+          <div class="demo-state-btns">
+            <button type="button" class="ghost-action-btn" id="demo-empty-search-btn">Preview Empty Search</button>
+            <button type="button" class="ghost-action-btn" id="demo-over-budget-btn">Load Over-Budget State</button>
+            <button type="button" class="ghost-action-btn" id="demo-reset-btn">Reset Simulated Data</button>
+          </div>
+        </aside>
+
+        <div class="proto-stage">
+          <div class="phone-frame" id="interactive-phone" role="region" aria-label="ClearSpend interactive mobile screen">
+            <div class="phone-statusbar" aria-hidden="true">
+              <span>9:41</span>
+              <span class="phone-notch"></span>
+              <span class="phone-status-right"><span>5G</span><span>100%</span></span>
+            </div>
+            <div class="phone-screen-body" id="phone-screen-body"></div>
+            <div class="toast" id="phone-toast" role="status" aria-live="polite"></div>
+            <nav class="app-tabbar" id="app-tabbar" aria-label="App bottom navigation"></nav>
+          </div>
+        </div>
+
+        <aside class="side-card" aria-label="Current screen design rationale">
+          <h2>Screen Notes</h2>
+          <div id="screen-inspector"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VIEW 2: All Screens Gallery Board -->
+    <section id="view-board" class="view-panel" aria-label="All designed screens overview">
+      <div class="board-intro">
+        <div>
+          <h2>Screen Overview Board</h2>
+          <p>All 7 core screens rendered live from the same design tokens and simulated data. Click any board button to open it interactively.</p>
+        </div>
+        <span class="status-badge neutral">Viewport: 390 × 820 mobile-first</span>
+      </div>
+      <div class="board-grid" id="board-grid"></div>
+    </section>
+
+    <!-- VIEW 3: Design System & Tokens -->
+    <section id="view-system" class="view-panel" aria-label="Design system tokens and components">
+      <div class="board-intro">
+        <div>
+          <h2>Design System</h2>
+          <p>Self-contained tokens, system typography, accessible contrast pairs, and 100% original inline SVG icons.</p>
+        </div>
+        <span class="status-badge ok">Zero External Dependencies</span>
+      </div>
+      <div id="design-system-content"></div>
+    </section>
+
+    <!-- VIEW 4: Assumptions, Decisions & Licenses -->
+    <section id="view-decisions" class="view-panel" aria-label="Assumptions, decisions, licensing and limitations">
+      <div class="board-intro">
+        <div>
+          <h2>Assumptions, Decisions &amp; Licensing</h2>
+          <p>Traceable record of scope choices, simulated inputs, asset provenance, and known limitations.</p>
+        </div>
+      </div>
+      <div id="decisions-content"></div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

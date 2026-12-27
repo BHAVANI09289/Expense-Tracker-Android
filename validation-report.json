@@ -1,0 +1,250 @@
+{
+  "project": "ClearSpend — Expense Tracker (Simulated)",
+  "timestamp": "2026-12-27T15:21:17.462Z",
+  "simulatedReferenceDate": "2026-12-27",
+  "summary": {
+    "totalChecks": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "monthlyTotals": {
+    "2026-10": 1810.19,
+    "2026-11": 1836.79,
+    "2026-12": 1714.24,
+    "2026-12-over-budget-demo": 2434.24
+  },
+  "contrastPairs": [
+    {
+      "label": "Light primary button",
+      "bg": "#0F766E",
+      "fg": "#FFFFFF",
+      "ratio": 5.47,
+      "pass": true
+    },
+    {
+      "label": "Light primary soft badge",
+      "bg": "#CCFBF1",
+      "fg": "#115E59",
+      "ratio": 6.73,
+      "pass": true
+    },
+    {
+      "label": "Light card primary text",
+      "bg": "#FFFFFF",
+      "fg": "#0F172A",
+      "ratio": 17.85,
+      "pass": true
+    },
+    {
+      "label": "Light card secondary text",
+      "bg": "#FFFFFF",
+      "fg": "#334155",
+      "ratio": 10.35,
+      "pass": true
+    },
+    {
+      "label": "Light card muted text",
+      "bg": "#FFFFFF",
+      "fg": "#526071",
+      "ratio": 6.42,
+      "pass": true
+    },
+    {
+      "label": "Light app muted text",
+      "bg": "#F8FAFC",
+      "fg": "#526071",
+      "ratio": 6.14,
+      "pass": true
+    },
+    {
+      "label": "Light success badge",
+      "bg": "#DCFCE7",
+      "fg": "#166534",
+      "ratio": 6.49,
+      "pass": true
+    },
+    {
+      "label": "Light warning badge",
+      "bg": "#FEF3C7",
+      "fg": "#92400E",
+      "ratio": 6.37,
+      "pass": true
+    },
+    {
+      "label": "Light danger badge",
+      "bg": "#FEE2E2",
+      "fg": "#991B1B",
+      "ratio": 6.8,
+      "pass": true
+    },
+    {
+      "label": "Light danger hero",
+      "bg": "#B91C1C",
+      "fg": "#FFFFFF",
+      "ratio": 6.47,
+      "pass": true
+    },
+    {
+      "label": "Dark primary button",
+      "bg": "#14B8A6",
+      "fg": "#042F2E",
+      "ratio": 5.81,
+      "pass": true
+    },
+    {
+      "label": "Dark primary soft badge",
+      "bg": "#134E4A",
+      "fg": "#99F6E4",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "label": "Dark card primary text",
+      "bg": "#1B263B",
+      "fg": "#F8FAFC",
+      "ratio": 14.47,
+      "pass": true
+    },
+    {
+      "label": "Dark card secondary text",
+      "bg": "#1B263B",
+      "fg": "#CBD5E1",
+      "ratio": 10.2,
+      "pass": true
+    },
+    {
+      "label": "Dark card muted text",
+      "bg": "#1B263B",
+      "fg": "#94A3B8",
+      "ratio": 5.9,
+      "pass": true
+    },
+    {
+      "label": "Dark danger badge",
+      "bg": "#7F1D1D",
+      "fg": "#FECACA",
+      "ratio": 6.93,
+      "pass": true
+    },
+    {
+      "label": "Dark warning badge",
+      "bg": "#78350F",
+      "fg": "#FDE68A",
+      "ratio": 7.28,
+      "pass": true
+    },
+    {
+      "label": "Dark success badge",
+      "bg": "#14532D",
+      "fg": "#BBF7D0",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "label": "Dark danger hero",
+      "bg": "#991B1B",
+      "fg": "#FFFFFF",
+      "ratio": 8.31,
+      "pass": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Zero external assets or CDN links",
+      "passed": true,
+      "details": "Scanned 6 runtime files; 0 external URLs"
+    },
+    {
+      "name": "No blocking native browser dialogs",
+      "passed": true,
+      "details": "Uses inline validation and inline delete confirmation"
+    },
+    {
+      "name": "WCAG 2.1 AA contrast ratios (Light & Dark)",
+      "passed": true,
+      "details": "All 19 pairs passed >= 4.5:1 (min: 5.47:1)"
+    },
+    {
+      "name": "HTML semantic & accessibility baseline",
+      "passed": true,
+      "details": "lang=true, viewport=true, title=true, main=true, live=true, dupIDs=0"
+    },
+    {
+      "name": "Synthetic dataset schema integrity",
+      "passed": true,
+      "details": "38 baseline + 3 over-budget demo records valid with unique IDs"
+    },
+    {
+      "name": "Budget math & threshold transitions",
+      "passed": true,
+      "details": "Oct=1810.19, Nov=1836.79, Dec=1714.24 (catSum=1714.24), OverBudgetDemoDec=2434.24 (Over budget)"
+    },
+    {
+      "name": "Transaction form validation rules",
+      "passed": true,
+      "details": "Invalid empty rejected (5 errors), negative rejected, valid accepted"
+    },
+    {
+      "name": "CSV export RFC-4180 escaping",
+      "passed": true,
+      "details": "Quotes, commas, and newlines properly escaped"
+    },
+    {
+      "name": "Inline SVG icons & charts render cleanly",
+      "passed": true,
+      "details": "32 original icons; 7-day bar, donut, and 3-month comparison SVGs generated"
+    },
+    {
+      "name": "js/app.js syntax validation",
+      "passed": true,
+      "details": "Parsed cleanly with zero syntax errors"
+    }
+  ],
+  "runtimeSmokeTests": {
+    "passed": 8,
+    "failed": 0,
+    "total": 8,
+    "results": [
+      {
+        "name": "All 7 screens (S1–S7) render cleanly",
+        "ok": true,
+        "detail": "No empty views, NaN, undefined, or [object Object]"
+      },
+      {
+        "name": "Studio views (Board, System, Decisions)",
+        "ok": true,
+        "detail": "7 artboards rendered (7); Design System & Decisions populated cleanly"
+      },
+      {
+        "name": "Empty Search state & Clear filters",
+        "ok": true,
+        "detail": "emptyState=true, recovered=true"
+      },
+      {
+        "name": "Over-Budget demo state",
+        "ok": true,
+        "detail": "Red hero card & exact deficit ($34.24) shown: true"
+      },
+      {
+        "name": "Reset Simulated Data",
+        "ok": true,
+        "detail": "Restored healthy balance ($685.76 remaining, On track): true"
+      },
+      {
+        "name": "Add Expense validation & create flow",
+        "ok": true,
+        "detail": "inlineErrors=true, savedAndToasted=true"
+      },
+      {
+        "name": "Edit & Inline Delete confirmation flow",
+        "ok": true,
+        "detail": "inlineConfirm=true, deleted=true"
+      },
+      {
+        "name": "Dark theme toggle",
+        "ok": true,
+        "detail": "data-theme=dark"
+      }
+    ]
+  }
+}
